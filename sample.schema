@@ -1,0 +1,5 @@
+endpoint -> string
+debug -> boolean
+log.file -> string
+log.name -> string
+retry -> integer
